@@ -17,6 +17,8 @@ Links:
 
 # GIS
 - Equal Earth: http://equal-earth.com/
+- https://github.com/tylermorganwall/rayshader
+- GEObus- http://www.citizensciencegis.org/projects/geobus/
 
 # Architecture 
 - Soft Systems (bob Williams): http://www.bobwilliams.co.nz/ewExternalFiles/ssm.pdf
@@ -26,5 +28,11 @@ Links:
 
 # IOT
 - https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/
+
+# Web
+- Static websites https://middlemanapp.com/
+
+# Python
+- Easy to use test framework for Jupyter Notebooks https://github.com/ReviewNB/treon
 
 Technology and the future of work: https://www.productivity.govt.nz/inquiry-content/3960?stage=2
