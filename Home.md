@@ -2,6 +2,9 @@ Welcome to the markcoetzee.github.io wiki!
 
 Links:
 
+# Remote Sensing
+- https://www.orfeo-toolbox.org/tag/tensorflow/
+
 # Scrum
 - https://www.scrumguides.org/scrum-guide.html
 - https://www.atlassian.com/agile/scrum/sprint-reviews
