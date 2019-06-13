@@ -22,12 +22,14 @@ Links:
 - Equal Earth: http://equal-earth.com/
 - https://github.com/tylermorganwall/rayshader
 - GEObus- http://www.citizensciencegis.org/projects/geobus/
+- Geographic technology standard models & schemas https://www.isotc211.org/
 
 # Architecture 
 - Soft Systems (bob Williams): http://www.bobwilliams.co.nz/ewExternalFiles/ssm.pdf
 - http://www.togaf.org/togaf9/chap01.html
 - https://sparxsystems.com/resources/casestudies/index.html
 - Machine Learning Product Management: Lessons Learned: https://blog.dominodatalab.com/machine-learning-product-management-lessons-learned/
+- https://github.com/ISO-TC211/UML-Best-Practices/wiki
 
 # IOT
 - https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/
