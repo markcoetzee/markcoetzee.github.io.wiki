@@ -1,5 +1,4 @@
 - Awesome Data Science with Python https://github.com/r0f1/datascience
-
 - Fair data principles: https://www.force11.org/group/fairgroup/fairprinciples (Accessible, interoperable, re-usable)
 - https://rev.dominodatalab.com/rev-2018/
 - https://www.dataquest.io/blog/sci-kit-learn-tutorial/
