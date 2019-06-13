@@ -5,15 +5,6 @@ Links:
 - https://www.scrumguides.org/scrum-guide.html
 - https://www.atlassian.com/agile/scrum/sprint-reviews
 
-# Data:
-- Fair data principles: https://www.force11.org/group/fairgroup/fairprinciples (Accessible, interoperable, re-usable)
-- https://rev.dominodatalab.com/rev-2018/
-- https://www.dataquest.io/blog/sci-kit-learn-tutorial/
-- https://medium.com/dunder-data/minimally-sufficient-pandas-a8e67f2a2428
-- https://www.rstudio.com/resources/webinars/shiny-developer-conference/
-- https://use-the-index-luke.com/
-- https://www.intechopen.com/books/time-series-analysis-and-applications
-
 # GIS
 - Equal Earth: http://equal-earth.com/
 - https://github.com/tylermorganwall/rayshader
