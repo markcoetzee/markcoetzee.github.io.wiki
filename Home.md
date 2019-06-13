@@ -4,6 +4,9 @@ Links:
 
 # Remote Sensing
 - https://www.orfeo-toolbox.org/tag/tensorflow/
+- https://github.com/sentinel-hub/sentinelhub-py
+- https://medium.com/sentinel-hub/release-of-sentinelhub-python-package-2-0-a3d47709f8fd
+- https://github.com/sentinel-hub/sentinelhub-py/blob/master/examples/ogc_request.ipynb
 
 # Scrum
 - https://www.scrumguides.org/scrum-guide.html
