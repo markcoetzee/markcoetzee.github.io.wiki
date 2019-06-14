@@ -1,0 +1,4 @@
+- https://www.mfe.govt.nz/sites/default/files/media/eidi_technical_report_2017.pdf
+- https://www.landcareresearch.co.nz/__data/assets/pdf_file/0008/154772/eIDI-and-LAWA.pdf
+- https://json-ld.org/
+- https://schema.org/
