@@ -6,3 +6,7 @@
 - https://www.rstudio.com/resources/webinars/shiny-developer-conference/
 - https://use-the-index-luke.com/
 - https://www.intechopen.com/books/time-series-analysis-and-applications
+
+
+https://algorithm.data61.csiro.au
+https://www.data61.csiro.au/
