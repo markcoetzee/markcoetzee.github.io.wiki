@@ -10,6 +10,7 @@ Links:
 - https://github.com/tylermorganwall/rayshader
 - GEObus- http://www.citizensciencegis.org/projects/geobus/
 - Geographic technology standard models & schemas https://www.isotc211.org/
+- updating realtime data and python https://learn.arcgis.com/en/projects/update-real-time-data-with-python/
 
 # Architecture 
 - Soft Systems (bob Williams): http://www.bobwilliams.co.nz/ewExternalFiles/ssm.pdf
