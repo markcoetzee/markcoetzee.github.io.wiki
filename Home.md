@@ -13,6 +13,8 @@ Links:
 - updating realtime data and python https://learn.arcgis.com/en/projects/update-real-time-data-with-python/
 - Aggregated Live Feed Methodologies: https://www.arcgis.com/home/item.html?id=5ea15f7a94d74318a68c37e3e4137905
 
+- https://www.esri.com/arcgis-blog/products/arcgis-pro/analytics/r-notebooks-in-arcgis-pro-for-spatial-data-science/
+
 # Architecture 
 - Soft Systems (bob Williams): http://www.bobwilliams.co.nz/ewExternalFiles/ssm.pdf
 - http://www.togaf.org/togaf9/chap01.html
