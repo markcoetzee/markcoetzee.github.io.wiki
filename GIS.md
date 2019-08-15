@@ -1,1 +1,2 @@
 - https://www.ordnancesurvey.co.uk/resources/carto-design/carto-design-principles.html
+- https://www.ordnancesurvey.co.uk/docs/user-guides/cartographic-stylesheet-user-guide.pdf
