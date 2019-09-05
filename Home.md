@@ -7,6 +7,8 @@ Links:
 
 # GIS
 - *BOK (Body of Knowledge): https://gistbok.ucgis.org/*
+- International Cartographic Association: https://icaci.org/
+
 - Equal Earth: http://equal-earth.com/
 - https://github.com/tylermorganwall/rayshader
 - GEObus- http://www.citizensciencegis.org/projects/geobus/
