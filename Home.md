@@ -33,6 +33,7 @@ Links:
 
 # Python
 - Easy to use test framework for Jupyter Notebooks https://github.com/ReviewNB/treon
+- CookieCutter
 
 Technology and the future of work: https://www.productivity.govt.nz/inquiry-content/3960?stage=2
 
