@@ -38,3 +38,6 @@ Technology and the future of work: https://www.productivity.govt.nz/inquiry-cont
 
 # Misc
 - https://www.mfe.govt.nz/sites/default/files/media/RMA/best-practice-guidelines-cme-final.pdf
+
+# LISP
+- Practical Common LISP http://www.gigamonkeys.com/book/
