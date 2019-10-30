@@ -21,6 +21,7 @@
 ### Associations
 - Survey and Spatial (https://www.surveyspatialnz.org/)
 - International Cartographic Association (https://icaci.org/)
+- NZ https://www.cartography.org.nz/
 - The Geospatial Research Institute  (https://geospatial.ac.nz/)
 - SIBA
 - NZTech
