@@ -1,0 +1,3 @@
+- Statistics Act 1975 (http://www.legislation.govt.nz/act/public/1975/0001/latest/DLM430705.html)
+- Privacy Act 1993 (http://www.legislation.govt.nz/act/public/1993/0028/latest/DLM296639.html)
+- data.gov Privacy (https://www.data.govt.nz/manage-data/privacy-and-security/)
