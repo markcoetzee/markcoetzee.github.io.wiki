@@ -8,6 +8,9 @@
 
 - NZ basemap data (https://www.nationalmap.co.nz/)
 
+### Companies
+- https://www.e-spatial.co.nz/
+
 ### Cartography
 - https://warrenrdavison.wixsite.com/maps/watershed
 
