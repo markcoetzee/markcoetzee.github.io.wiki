@@ -6,6 +6,8 @@
 
 - Geographic data science with Python (https://geographicdata.science/book/notebooks/05_choropleth.html)
 
+- NZ basemap data (https://www.nationalmap.co.nz/)
+
 ### Cartography
 - https://warrenrdavison.wixsite.com/maps/watershed
 
