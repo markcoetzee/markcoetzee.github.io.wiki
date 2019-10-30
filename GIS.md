@@ -10,9 +10,13 @@
 
 ### Companies
 - https://www.e-spatial.co.nz/
+- Eagle Tech
 
 ### Cartography
 - https://warrenrdavison.wixsite.com/maps/watershed
+
+### Awards
+- https://www.nzsea.org/2019.html
 
 ### Associations
 - Survey and Spatial (https://www.surveyspatialnz.org/)
