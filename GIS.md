@@ -8,9 +8,16 @@
 
 - NZ basemap data (https://www.nationalmap.co.nz/)
 
+- THE NZ BIM HANDBOOK (https://www.biminnz.co.nz/nz-bim-handbook)
+- https://www.dia.govt.nz/Three-waters-review
+- https://nzta.govt.nz/roads-and-rail/asset-management-data-standard/resources/
+- Transport data model (https://standards.meta-connect.com/)
+
 ### Companies
 - https://www.e-spatial.co.nz/
 - Eagle Tech
+- https://ageospatialsolution.com/
+- https://algorithm.data61.csiro.au
 
 ### Cartography
 - https://warrenrdavison.wixsite.com/maps/watershed
