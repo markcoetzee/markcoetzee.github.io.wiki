@@ -48,3 +48,6 @@
 ### Geodatabase
 - https://desktop.arcgis.com/en/arcmap/latest/manage-data/geodatabases/geodatabase-design-steps.htm
 
+### Learning
+- Geographic Data Science (http://darribas.org/gds18/overview.html)
+- https://github.com/darribas/gds18
