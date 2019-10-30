@@ -50,4 +50,4 @@
 
 ### Learning
 - Geographic Data Science (http://darribas.org/gds18/overview.html)
-- https://github.com/darribas/gds18
+- https://github.com/darribas/gds18 and http://darribas.org/gds19/index.html
