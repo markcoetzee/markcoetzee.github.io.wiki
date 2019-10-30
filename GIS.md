@@ -12,6 +12,9 @@
 - https://www.dia.govt.nz/Three-waters-review
 - https://nzta.govt.nz/roads-and-rail/asset-management-data-standard/resources/
 - Transport data model (https://standards.meta-connect.com/)
+### ArcPro
+- https://community.esri.com/groups/esri-training/blog/2017/02/01/five-python-code-snippets-for-arcgis-pro-mapping-tasks
+- https://pro.arcgis.com/en/pro-app/arcpy/mapping/guidelines-for-arcpy-mapping.htm
 
 ### Companies
 - https://www.e-spatial.co.nz/
@@ -32,3 +35,11 @@
 - The Geospatial Research Institute  (https://geospatial.ac.nz/)
 - SIBA
 - NZTech
+
+### Live data
+- Using Live Feed Layers in Analytical Workflows (https://www.esri.com/arcgis-blog/products/arcgis-online/real-time/using-live-feed-layers-in-analytical-workflows/)
+- Automated Report Generation using ArcGIS Pro, ArcPy MapSeries Module and Python (https://www.in.gov/gis/files/GISDay%20ISDA.pdf)
+
+### Geodatabase
+- https://desktop.arcgis.com/en/arcmap/latest/manage-data/geodatabases/geodatabase-design-steps.htm
+
