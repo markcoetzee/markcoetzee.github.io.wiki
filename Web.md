@@ -7,3 +7,4 @@
 
 ### Design
 - https://sharepointlookbook.azurewebsites.net/
+- https://www.c82.net/euclid/
