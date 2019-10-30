@@ -12,6 +12,10 @@
 - https://www.dia.govt.nz/Three-waters-review
 - https://nzta.govt.nz/roads-and-rail/asset-management-data-standard/resources/
 - Transport data model (https://standards.meta-connect.com/)
+
+### Geospatial Concept of Operations
+- Homeland Security Enterprise (HSE) Geospatial Concept of Operations (GeoCONOPS) (https://communities.geoplatform.gov/geoconops/)
+
 ### ArcPro
 - https://community.esri.com/groups/esri-training/blog/2017/02/01/five-python-code-snippets-for-arcgis-pro-mapping-tasks
 - https://pro.arcgis.com/en/pro-app/arcpy/mapping/guidelines-for-arcpy-mapping.htm
