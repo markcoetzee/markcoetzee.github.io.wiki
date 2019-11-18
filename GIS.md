@@ -21,6 +21,11 @@
 - https://community.esri.com/groups/esri-training/blog/2017/02/01/five-python-code-snippets-for-arcgis-pro-mapping-tasks
 - https://pro.arcgis.com/en/pro-app/arcpy/mapping/guidelines-for-arcpy-mapping.htm
 
+## QGIS
+- https://courses.spatialthoughts.com/pyqgis-in-a-day.html
+- https://www.qgistutorials.com/en/index.html
+
+
 ### Companies
 - https://www.e-spatial.co.nz/
 - Eagle Tech
