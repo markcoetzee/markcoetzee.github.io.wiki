@@ -1,1 +1,2 @@
-- https://theodi.org/knowledge-opinion/the-week-in-data/
+- theODI https://theodi.org/knowledge-opinion/the-week-in-data/
+- NZTech https://us5.list-manage.com/subscribe?u=6cd211649fd1d09c759c0112f&id=6b31ec78f7
