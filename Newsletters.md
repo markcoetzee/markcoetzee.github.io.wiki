@@ -1,1 +1,1 @@
-- https://theodi.org/knowledge-opinion/news/
+- https://theodi.org/knowledge-opinion/the-week-in-data/
