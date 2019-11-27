@@ -19,6 +19,8 @@ Links:
 - https://www.esri.com/arcgis-blog/products/arcgis-pro/analytics/r-notebooks-in-arcgis-pro-for-spatial-data-science/
 - https://www.naturalearthdata.com/
 
+- https://notebooks.esri.com/
+
 # Architecture 
 - Soft Systems (bob Williams): http://www.bobwilliams.co.nz/ewExternalFiles/ssm.pdf
 - http://www.togaf.org/togaf9/chap01.html
