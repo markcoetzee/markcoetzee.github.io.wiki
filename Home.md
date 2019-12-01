@@ -45,3 +45,6 @@ Technology and the future of work: https://www.productivity.govt.nz/inquiry-cont
 
 # LISP
 - Practical Common LISP http://www.gigamonkeys.com/book/
+
+Library
+- https://www.loc.gov/search/?q=Map+of+the+Grand+River+watershed&sp=2
