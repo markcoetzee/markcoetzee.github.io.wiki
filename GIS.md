@@ -13,6 +13,9 @@
 - https://nzta.govt.nz/roads-and-rail/asset-management-data-standard/resources/
 - Transport data model (https://standards.meta-connect.com/)
 
+### aggregated live feed methodologies
+- https://www.arcgis.com/home/group.html?id=8f3721913b474c87910c767e717bdc20#overview
+
 ### Geospatial Concept of Operations
 - Homeland Security Enterprise (HSE) Geospatial Concept of Operations (GeoCONOPS) (https://communities.geoplatform.gov/geoconops/)
 - https://msc.fema.gov/portal/home (FEMA Flood Map Service Center)
