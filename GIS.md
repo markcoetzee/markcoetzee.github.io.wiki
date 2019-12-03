@@ -66,3 +66,6 @@
 
 ## Tom Patterson
 - http://www.shadedrelief.com/
+
+## Antartica QGIS
+- https://quantarctica.npolar.no/
