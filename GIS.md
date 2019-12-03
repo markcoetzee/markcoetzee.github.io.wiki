@@ -63,3 +63,6 @@
 
 ## Data quality
 - http://proceedings.esri.com/library/userconf/fed17/papers/fed_29.pdf
+
+## Tom Patterson
+- http://www.shadedrelief.com/
