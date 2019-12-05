@@ -3,4 +3,5 @@
 - NESI: https://mailchi.mp/nesi/news-november2019?e=a277ca9477
 - Data Elixir: https://dataelixir.com/
 - Census Advisory Newsletter
+- https://canterburytech.nz/
 
