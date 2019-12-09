@@ -4,3 +4,5 @@
 
 - http://sectorsdashboard.mbie.govt.nz/
 - https://figure.nz/chart/WRpSmBftC60lEu2q
+
+- The Definitive Handbook of Business Continuity Management
