@@ -54,8 +54,9 @@
 - Using Live Feed Layers in Analytical Workflows (https://www.esri.com/arcgis-blog/products/arcgis-online/real-time/using-live-feed-layers-in-analytical-workflows/)
 - Automated Report Generation using ArcGIS Pro, ArcPy MapSeries Module and Python (https://www.in.gov/gis/files/GISDay%20ISDA.pdf)
 
-### Geodatabase
+### Database
 - https://desktop.arcgis.com/en/arcmap/latest/manage-data/geodatabases/geodatabase-design-steps.htm
+- Spatialite" https://www.gaia-gis.it/fossil/libspatialite/index
 
 ### Learning
 - Geographic Data Science (http://darribas.org/gds18/overview.html)
