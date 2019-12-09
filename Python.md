@@ -9,3 +9,5 @@
 ## GIS
 
 - Using Arcade and the ArcGIS API for Python: https://arcade-and-the-arcgis-api-for-python.netlify.com/0
+
+- Introduction to Computer Science and Programming Using Python: https://www.edx.org/course/introduction-to-computer-science-and-programming-7
