@@ -56,7 +56,7 @@
 
 ### Database
 - https://desktop.arcgis.com/en/arcmap/latest/manage-data/geodatabases/geodatabase-design-steps.htm
-- Spatialite" https://www.gaia-gis.it/fossil/libspatialite/index
+- Spatialite: https://www.gaia-gis.it/fossil/libspatialite/index
 
 ### Learning
 - Geographic Data Science (http://darribas.org/gds18/overview.html)
