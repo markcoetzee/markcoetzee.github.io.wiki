@@ -73,3 +73,7 @@
 
 ## Scripts
 - https://community.esri.com/thread/208467-download-feature-service-as-file-geodatabase
+
+## Open data
+- https://wiki.osgeo.org/wiki/INSPIRE
+- https://inspire.ec.europa.eu/
