@@ -77,3 +77,4 @@
 ## Open data
 - https://wiki.osgeo.org/wiki/INSPIRE
 - https://inspire.ec.europa.eu/
+- https://www.opengeospatial.org/standards/waterml
