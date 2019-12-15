@@ -70,3 +70,6 @@
 
 ## Antartica QGIS
 - https://quantarctica.npolar.no/
+
+## Scripts
+- https://community.esri.com/thread/208467-download-feature-service-as-file-geodatabase
