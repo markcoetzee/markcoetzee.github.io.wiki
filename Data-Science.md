@@ -13,5 +13,7 @@ https://www.data61.csiro.au/
 
 Pattern Recognition and Machine learning book: https://www.microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf
 
+- https://towardsdatascience.com/is-your-company-too-dumb-to-be-data-driven-696932d597c3
+
 ## Cloud
 - https://azure.microsoft.com/en-us/services/devops/
