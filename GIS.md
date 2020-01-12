@@ -74,6 +74,8 @@
 ## Scripts
 - https://community.esri.com/thread/208467-download-feature-service-as-file-geodatabase
 
+- Importing-LDS-CSV-data-into-your-database: https://www.linz.govt.nz/system/files_force/media/pages-attachments/Importing-LDS-CSV-data-into-your-database.pdf
+
 ## Open data
 - https://wiki.osgeo.org/wiki/INSPIRE
 - https://inspire.ec.europa.eu/
