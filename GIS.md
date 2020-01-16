@@ -53,6 +53,7 @@
 ### Live data
 - Using Live Feed Layers in Analytical Workflows (https://www.esri.com/arcgis-blog/products/arcgis-online/real-time/using-live-feed-layers-in-analytical-workflows/)
 - Automated Report Generation using ArcGIS Pro, ArcPy MapSeries Module and Python (https://www.in.gov/gis/files/GISDay%20ISDA.pdf)
+- https://www.esri.com/arcgis-blog/products/arcgis-living-atlas/data-management/dont-let-your-content-go-stale/
 
 ### Database
 - https://desktop.arcgis.com/en/arcmap/latest/manage-data/geodatabases/geodatabase-design-steps.htm
