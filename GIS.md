@@ -73,6 +73,7 @@
 
 ## Scripts
 - https://community.esri.com/thread/208467-download-feature-service-as-file-geodatabase
+- Sharing: https://codesharing.arcgis.com/?dbid=12807
 
 - Importing-LDS-CSV-data-into-your-database: https://www.linz.govt.nz/system/files_force/media/pages-attachments/Importing-LDS-CSV-data-into-your-database.pdf
 
