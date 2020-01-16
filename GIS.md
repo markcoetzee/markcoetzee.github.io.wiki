@@ -81,3 +81,6 @@
 - https://inspire.ec.europa.eu/
 - https://www.opengeospatial.org/standards/waterml
 - https://www.opengroup.org/
+
+# Street name index
+- https://www.esri.com/arcgis-blog/products/product/mapping/creating-street-name-indexes/
