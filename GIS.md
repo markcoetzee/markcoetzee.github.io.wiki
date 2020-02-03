@@ -78,6 +78,9 @@
 
 - Importing-LDS-CSV-data-into-your-database: https://www.linz.govt.nz/system/files_force/media/pages-attachments/Importing-LDS-CSV-data-into-your-database.pdf
 
+## Colours
+- https://www.linz.govt.nz/data/linz-data-service/guides-and-documentation/styling-hints-and-tips-for-linz-basemaps
+
 ## Open data
 - https://wiki.osgeo.org/wiki/INSPIRE
 - https://inspire.ec.europa.eu/
