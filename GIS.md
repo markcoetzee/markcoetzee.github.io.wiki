@@ -62,6 +62,7 @@
 ### Learning
 - Geographic Data Science (http://darribas.org/gds18/overview.html)
 - https://github.com/darribas/gds18 and http://darribas.org/gds19/index.html
+- https://learn.arcgis.com/en/arcgis-book/
 
 ## Data quality
 - http://proceedings.esri.com/library/userconf/fed17/papers/fed_29.pdf
