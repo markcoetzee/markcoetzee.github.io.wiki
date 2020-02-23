@@ -11,5 +11,5 @@
 ***
 
 - “The Applied Critical Thinking Handbook” https://fas.org/irp/doddir/army/critthink.pdf
-- “Red Teaming Guide”, available from www.gov.uk
+- “Red Teaming Guide”, https://www.gov.uk/government/publications/a-guide-to-red-teaming
 - Zenko, M. (2015). Red Team: How to succeed by thinking like the enemy. New York: Basic Books. 
