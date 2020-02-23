@@ -6,3 +6,10 @@
 - https://figure.nz/chart/WRpSmBftC60lEu2q
 
 - The Definitive Handbook of Business Continuity Management: https://www.bookdepository.com/Definitive-Handbook-Business-Continuity-Management-Andrew-Hiles/9780470670149?ref=grid-view&qid=1575593061832&sr=1-1
+
+
+***
+
+- “The Applied Critical Thinking Handbook” https://fas.org/irp/doddir/army/critthink.pdf
+- “Red Teaming Guide”, available from www.gov.uk
+- Zenko, M. (2015). Red Team: How to succeed by thinking like the enemy. New York: Basic Books. 
