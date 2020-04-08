@@ -13,6 +13,8 @@
 
 - Introduction to Computer Science and Programming Using Python: https://www.edx.org/course/introduction-to-computer-science-and-programming-7
 
+- Eathlab tutorial: https://www.earthdatascience.org/courses/use-data-open-source-python/
+
 ## Top 10
 
 - https://tryolabs.com/blog/2019/12/10/top-10-python-libraries-of-2019/
