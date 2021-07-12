@@ -90,3 +90,10 @@
 
 # Street name index
 - https://www.esri.com/arcgis-blog/products/product/mapping/creating-street-name-indexes/
+
+# lidar
+- https://coast.noaa.gov/data/digitalcoast/pdf/lidar-101.pdf
+- https://www.asprs.org/a/society/committees/lidar/Downloads/Vertical_Accuracy_Reporting_for_Lidar_Data.pdf
+- https://lidarmag.com/2018/11/27/oh-one-more-thing/
+- file:///C:/Users/coetzeem/Downloads/loci_nz-lidar-base-procurement-guide-20161220.pdf
+- https://www.eqc.govt.nz/sites/public_files/Appendix%20G.pdf
