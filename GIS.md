@@ -38,6 +38,9 @@
 ### Cartography
 - https://warrenrdavison.wixsite.com/maps/watershed
 - GRCA Watershed Flow Map: http://www.arcgis.com/home/item.html?id=28a92e552e1e489e8fd58ab051de7b98
+- Cheysson Style: https://carto.maps.arcgis.com/home/item.html?id=6b12e5149fd549f4829725ea46affb55
+- David Rumsey Map Collection: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~309567~90079427:Circulation-Parisienne,-Mouvement-d?sort=pub_list_no_initialsort%2Cpub_date%2Cpub_list_no%2Cseries_no&qvq=w4s:/who%2FCheysson%25252C%2B%2525C3%252589mile;q:album%20de%20statistique;sort:pub_list_no_initialsort%2Cpub_date%2Cpub_list_no%2Cseries_no;lc:RUMSEY~8~1&mi=258&trs=480
+- Gannett Census Atlas: https://twitter.com/infowetrust/status/1387099818850357248/photo/1
 
 ### Awards
 - https://www.nzsea.org/2019.html
