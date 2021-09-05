@@ -51,3 +51,5 @@ Library
 
 Research
 - https://www.nzta.govt.nz/assets/resources/611/611.pdf
+
+Daylight savings background: https://www.scribd.com/document/499346145/Hudson-On-Seasonal-Time#from_embed
